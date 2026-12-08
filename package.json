@@ -1,0 +1,24 @@
+{
+  "name": "project-k-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable Project K LLM Evaluation Harness (Performance, Recall, Native Tool-Calling, Injection Safety, Multilingual & Vision OCR)",
+  "scripts": {
+    "bench": "node --env-file-if-exists=.env src/index.ts",
+    "bench:tier0": "node --env-file-if-exists=.env src/index.ts --tier 0",
+    "bench:tier1": "node --env-file-if-exists=.env src/index.ts --tier 1",
+    "bench:tier2": "node --env-file-if-exists=.env src/index.ts --tier 2",
+    "test": "node --import tsx --test src/benchmark.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+
+results/raw-*.json
+results/PROJECT_K_ALL_TIERS_q8-0_TRANSCRIPTS-v4.md
